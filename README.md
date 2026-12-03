@@ -8,17 +8,17 @@ I build web and mobile apps independently, from user interfaces and backend APIs
 
 ## Selected projects
 
-### Framvo
-
-A web and Android platform for photo-frame campaigns. Creators publish artwork, and people can add a photo, adjust it, and share the result.
-
-[Live site](https://framvo.com) · [Google Play](https://play.google.com/store/apps/details?id=com.framvo.app) · [Case study](https://muhammadusama.dev/projects/framvo)
-
 ### Chatzora
 
 An AI assistant platform that answers questions from business documents and website content. It includes a web dashboard, an embeddable chat widget, and an Android inbox.
 
 [Live site](https://chatzora.com) · [Google Play](https://play.google.com/store/apps/details?id=com.chatzora.dashboard) · [Case study](https://muhammadusama.dev/projects/chatzora)
+
+### Framvo
+
+A web and Android platform for photo-frame campaigns. Creators publish artwork, and people can add a photo, adjust it, and share the result.
+
+[Live site](https://framvo.com) · [Google Play](https://play.google.com/store/apps/details?id=com.framvo.app) · [Case study](https://muhammadusama.dev/projects/framvo)
 
 ### Al-Maktaba
 
