@@ -22,12 +22,12 @@ An AI assistant platform that answers questions from business documents and webs
 
 ### Al-Maktaba
 
-A mobile library for Arabic and Urdu books with PDF reading, offline downloads, and saved reading progress. The website is live, and the Android release is in preparation.
+A mobile library for Arabic and Urdu books with PDF reading, offline downloads, and saved reading progress. I built the public website with Astro.
 
-[Live site](https://almaktaba.muhammadusama.dev) · [Case study](https://muhammadusama.dev/projects/almaktaba)
+[Live site](https://almaktaba.muhammadusama.dev) · [Google Play](https://play.google.com/store/apps/details?id=dev.muhammadusama.almaktaba) · [Case study](https://muhammadusama.dev/projects/almaktaba)
 
 ## Core stack
 
-TypeScript · React · Next.js · React Native · Expo · Supabase · PostgreSQL
+TypeScript · React · Next.js · Astro · React Native · Expo · Supabase · PostgreSQL
 
 [Engineering notes](https://muhammadusama.dev/writing) · [Creative Lab](https://muhammadusama.dev/lab)
