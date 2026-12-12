@@ -26,6 +26,12 @@ A mobile library for Arabic and Urdu books with PDF reading, offline downloads, 
 
 [Live site](https://almaktaba.muhammadusama.dev) · [Google Play](https://play.google.com/store/apps/details?id=dev.muhammadusama.almaktaba) · [Case study](https://muhammadusama.dev/projects/almaktaba)
 
+### Muse Invite Codes
+
+A community directory for sharing Muse referral codes. I built the mobile copy flow, submission checks and moderation dashboard with Cloudflare Workers, D1 and Turnstile.
+
+[Live site](https://muse.muhammadusama.dev/) · [Case study](https://muhammadusama.dev/projects/muse-invite-codes)
+
 ## Core stack
 
 TypeScript · React · Next.js · Astro · React Native · Expo · Supabase · PostgreSQL
