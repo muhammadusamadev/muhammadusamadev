@@ -4,7 +4,7 @@ Full-stack web & app developer · Karachi, Pakistan
 
 I build web and mobile apps independently, from user interfaces and backend APIs through Android releases. I’m open to freelance projects and full-time opportunities, including remote work.
 
-[Portfolio](https://muhammadusama.dev) · [Résumé](https://muhammadusama.dev/resume) · [LinkedIn](https://www.linkedin.com/in/muhammadusamadeveloper/) · [Email](mailto:chat@muhammadusama.dev)
+[Portfolio](https://muhammadusama.dev) · [Résumé](https://muhammadusama.dev/resume) · [LinkedIn](https://www.linkedin.com/in/muhammadusamadeveloper/) · [X (@m_usama_dev)](https://x.com/m_usama_dev) · [Email](mailto:chat@muhammadusama.dev)
 
 ## Selected projects
 
